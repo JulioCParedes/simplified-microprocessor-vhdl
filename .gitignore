@@ -1,0 +1,15 @@
+# VHDL / simulation outputs
+*.vcd
+*.ghw
+*.wlf
+*.cf
+work/
+work-obj*.cf
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# VS Code settings, optional
+.vscode/
